@@ -1,0 +1,15 @@
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\bin\Debug\net8.0\HttpServer.exe
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\bin\Debug\net8.0\HttpServer.deps.json
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\bin\Debug\net8.0\HttpServer.runtimeconfig.json
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\bin\Debug\net8.0\HttpServer.dll
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\bin\Debug\net8.0\HttpServer.pdb
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\obj\Debug\net8.0\HttpServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\obj\Debug\net8.0\HttpServer.AssemblyInfoInputs.cache
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\obj\Debug\net8.0\HttpServer.AssemblyInfo.cs
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\obj\Debug\net8.0\HttpServer.csproj.CoreCompileInputs.cache
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\obj\Debug\net8.0\HttpServer.sourcelink.json
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\obj\Debug\net8.0\HttpServer.dll
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\obj\Debug\net8.0\refint\HttpServer.dll
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\obj\Debug\net8.0\HttpServer.pdb
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\obj\Debug\net8.0\HttpServer.genruntimeconfig.cache
+C:\Users\A store\RiderProjects\HttpServer\HttpServer\obj\Debug\net8.0\ref\HttpServer.dll
