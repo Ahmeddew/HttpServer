@@ -1,7 +1,7 @@
 using System.Text;
 using HttpServer.Http.Models;
 
-namespace HttpServer.Routing;
+namespace HttpServer.Http.Routing;
 
 public class Router
 {
